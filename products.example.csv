@@ -1,0 +1,5 @@
+enabled,name,products,aff_link,interval_minutes,min_discount,min_price,max_price,min_rating,lowest_in_days,near_lowest_days,near_lowest_pct,notes
+x,JBL Go 3,https://www.lazada.vn/products/loa-bluetooth-jbl-go-3-i2345678901-s12345678901.html,https://s.lazada.vn/s.EXAMPLE?sub_id1=quest1ctw,,,,600.000,,,,,alert when it costs 600.000 or less
+x,Robot hút bụi,"https://www.lazada.vn/products/robot-hut-bui-lau-nha-i1111111111-s2222222222.html, https://www.lazada.vn/products/robot-hut-bui-thong-minh-i3333333333-s4444444444.html",,120,30%,,,,7,30,3,two links share the rules: 30% off and a good price vs history
+x,Tai nghe,https://www.lazada.vn/products/tai-nghe-bluetooth-i5555555555-s6666666666.html,,60,,,,,7,,,alert on every new 7-day low
+,Nồi chiên,https://www.lazada.vn/products/noi-chien-khong-dau-i7777777777-s8888888888.html,,180,40%,,1.500.000,4.5,,,,paused (enabled empty)

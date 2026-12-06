@@ -1,0 +1,29 @@
+{
+  "mods": {
+    "listItems": [
+      {
+        "name": "Nồi chiên không dầu Philips HD9252 4.1L",
+        "itemId": "2345678901",
+        "image": "https://img.lazcdn.com/g/p/abc.jpg",
+        "itemUrl": "//www.lazada.vn/products/noi-chien-philips-i2345678901-s123.html",
+        "price": "1290000.00",
+        "originalPrice": "2490000.00",
+        "discount": "-48%",
+        "ratingScore": "4.8235",
+        "review": "512",
+        "itemSoldCntShow": "1.2K sold",
+        "sellerName": "Philips Official Store",
+        "icons": [{"domClass": "image-icon-lazmall", "type": "img"}]
+      },
+      {
+        "name": "Nồi chiên không dầu mini",
+        "itemId": "999",
+        "itemUrl": "https://www.lazada.vn/products/mini-i999.html",
+        "price": "350000",
+        "ratingScore": "",
+        "itemSoldCntShow": "Đã bán 1.234"
+      },
+      {"name": "no price", "itemId": "1"}
+    ]
+  }
+}

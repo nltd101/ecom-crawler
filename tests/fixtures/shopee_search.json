@@ -1,0 +1,24 @@
+{
+  "error": null,
+  "items": [
+    {
+      "item_basic": {
+        "itemid": 22334455,
+        "shopid": 778899,
+        "name": "Robot hút bụi lau nhà Xiaomi S10",
+        "image": "vn-11134207-abc",
+        "price": 399000000000,
+        "price_before_discount": 790000000000,
+        "historical_sold": 1530,
+        "item_rating": {"rating_star": 4.91},
+        "is_official_shop": true,
+        "shop_name": "Xiaomi Official"
+      }
+    },
+    {
+      "itemid": 1, "shopid": 2, "name": "No discount", "price_min": 10000000000,
+      "price_before_discount": 0, "sold": 3, "item_rating": {"rating_star": 0}
+    },
+    {"item_basic": {"itemid": 5, "shopid": 6, "name": "no price"}}
+  ]
+}

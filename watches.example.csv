@@ -1,0 +1,6 @@
+enabled,name,keywords,categories,max_pages,interval_minutes,min_discount,min_price,max_price,min_rating,min_sold,mall_only,include_words,exclude_words,lowest_in_days,near_lowest_days,near_lowest_pct,notes
+x,Phone,,dien-thoai-di-dong,5,,40%,,,4.5,50,,,"cũ, phụ kiện, ốp, linh kiện",7,30,3,
+x,Gaming keyboard,,ban-phim-danh-cho-choi-game,,120,40%,,1.500.000,4.5,50,,,"cũ, phụ kiện, linh kiện",7,30,3,
+x,Mousepad,,shop-mousepads,,240,40%,,,4.5,50,,,cũ,7,30,3,
+,Air fryer,nồi chiên không dầu,,,120,40%,,1.500.000,4.5,50,,,"cũ, phụ kiện",7,30,3,paused
+,Robot vacuum,"robot hút bụi, robot lau nhà",,,240,40%,,5.000.000,4.5,50,x,,"cũ, phụ kiện",7,,,paused; LazMall only
